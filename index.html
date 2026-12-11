@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>C5ONE | Tecnologia &amp; Inovação</title>
+    <meta name="description" content="C5ONE Tecnologia & Inovação.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="wrap navin">
+            <a class="brand" href="#inicio" aria-label="C5ONE início">
+                <svg viewBox="0 0 100 100" role="img" aria-label="Símbolo de cinco pessoas">
+                    <defs>
+                        <linearGradient id="b" x2="1" y2="1">
+                            <stop stop-color="#00c7ed" />
+                            <stop offset="1" stop-color="#0759d8" />
+                        </linearGradient>
+                        <linearGradient id="g" x2="1" y2="1">
+                            <stop stop-color="#a2ed32" />
+                            <stop offset="1" stop-color="#00a98c" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="46" fill="none" stroke="blue" stroke-width="1.5" />
+                    <g fill="none" stroke-width="8" stroke-linecap="round">
+                        <path d="M50 17 Q67 23 58 42" stroke="url(#b)" />
+                        <path d="M82 39 Q80 57 61 56" stroke="url(#g)" />
+                        <path d="M69 83 Q51 85 48 65" stroke="url(#b)" />
+                        <path d="M19 65 Q16 48 39 47" stroke="url(#g)" />
+                        <path d="M28 19 Q46 12 48 36" stroke="url(#b)" />
+                    </g>
+                    <g>
+                        <circle cx="50" cy="12" r="7" fill="#0ab6f2" />
+                        <circle cx="87" cy="39" r="7" fill="#6bdc45" />
+                        <circle cx="69" cy="88" r="7" fill="#13b7c4" />
+                        <circle cx="13" cy="66" r="7" fill="#2bcf74" />
+                        <circle cx="25" cy="14" r="7" fill="#087ee0" />
+                    </g>
+                </svg>
+                <span class="brandname"><b>C5</b>ONE<small>TECNOLOGIA &amp; INOVAÇÃO</small></span>
+            </a>
+            <nav class="links" id="links">
+                <a href="#sobre">Quem somos</a>
+                <a href="#solucoes">Soluções</a>
+                <a href="#valores">Diferenciais</a>
+                <a class="contactbtn" href="#contato">Fale conosco</a>
+            </nav>
+            <button class="menu" id="menu" aria-label="Abrir menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO APENAS COM IMAGENS EM TELA CHEIA + VÉU -->
+        <section class="hero" id="inicio">
+            <div class="hero-bg-slider" aria-hidden="true">
+                <div class="hero-bg-slide active" style="background-image: url('assets/img/hero1.jpg');"></div>
+                <div class="hero-bg-slide" style="background-image: url('assets/img/hero2.jpg');"></div>
+                <div class="hero-bg-slide" style="background-image: url('assets/img/hero3.jpg');"></div>
+            </div>
+        </section>
+
+        <!-- QUEM SOMOS -->
+        <section class="section" id="sobre">
+            <div class="wrap">
+                <div class="center">
+                    <div class="kicker">QUEM SOMOS</div>
+                    <h2>Uma união de ideias. Um propósito em comum.</h2>
+                    <p class="lead">A C5ONE nasce da união de cinco pessoas que compartilham a vontade de aprender,
+                        inovar e evoluir. Acreditamos que conhecimento, colaboração e tecnologia podem abrir novos
+                        caminhos.</p>
+                </div>
+                <div class="aboutgrid">
+                    <div class="aboutpanel">
+                        <h3>Mais do que tecnologia, movimento.</h3>
+                        <p>Somos movidos pela busca constante por conhecimento e pela vontade de transformar ideias em
+                            resultados. Cada desafio é uma oportunidade de aprender, colaborar e construir algo melhor.
+                        </p>
+                    </div>
+                    <div>
+                        <div class="stats">
+                            <div class="stat"><b>05</b><span>mentes</span></div>
+                            <div class="stat"><b>01</b><span>visão</span></div>
+                            <div class="stat"><b>∞</b><span>possibilidades</span></div>
+                        </div>
+                        <div class="notice">Nossa história começou na faculdade e segue sendo escrita com estudo,
+                            trabalho, parceria e evolução constante.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOLUÇÕES (6 CARDS COLORIDOS) -->
+        <section class="section services" id="solucoes">
+            <div class="wrap">
+                <div class="center">
+                    <div class="kicker">O QUE FAZEMOS</div>
+                    <h2>Tecnologia para conectar possibilidades.</h2>
+                    <p class="lead">O cliente resolvendo toda a base tecnológica do ambiente em um só lugar, desde
+                        cabeamento estruturado, câmeras e Software de gestão.</p>
+
+                    <div class="filter-pills">
+                        <span class="pill active">INFRAESTRUTURA &amp; REDES</span>
+                        <span class="pill">SEGURANÇA &amp; FIBRA</span>
+                        <span class="pill">SISTEMAS &amp; INOVAÇÃO</span>
+                    </div>
+                </div>
+
+                <div class="cards">
+                    <article class="service card-azul-marcante">
+                        <div class="ico">⌘</div>
+                        <div class="service-body">
+                            <h3>Infraestrutura e Redes</h3>
+                            <p>Conectividade, organização e estrutura tecnológica para ambientes profissionais.</p>
+                            <a href="#contato" class="card-action">SOLICITAR PROJETO ↗</a>
+                        </div>
+                    </article>
+                    <article class="service card-azul-ciano">
+                        <div class="ico">⌁</div>
+                        <div class="service-body">
+                            <h3>Cabeamento e Fibra Óptica</h3>
+                            <p>Projetos de conectividade com foco em desempenho, organização e confiabilidade.</p>
+                            <a href="#contato" class="card-action">SOLICITAR PROJETO ↗</a>
+                        </div>
+                    </article>
+                    <article class="service card-verde">
+                        <div class="ico">◉</div>
+                        <div class="service-body">
+                            <h3>Segurança e CFTV</h3>
+                            <p>Soluções de monitoramento e tecnologia para ampliar a segurança dos ambientes.</p>
+                            <a href="#contato" class="card-action">SOLICITAR PROJETO ↗</a>
+                        </div>
+                    </article>
+                    <article class="service card-neon">
+                        <div class="ico">⚙</div>
+                        <div class="service-body">
+                            <h3>Suporte e Manutenção</h3>
+                            <p>Apoio técnico, diagnóstico e manutenção de equipamentos e sistemas.</p>
+                            <a href="#contato" class="card-action">SOLICITAR PROJETO ↗</a>
+                        </div>
+                    </article>
+                    <article class="service card-escuro">
+                        <div class="ico">▣</div>
+                        <div class="service-body">
+                            <h3>Sistemas e Soluções Digitais</h3>
+                            <p>Ideias e ferramentas digitais para simplificar processos e apoiar resultados.</p>
+                            <a href="#contato" class="card-action">SOLICITAR PROJETO ↗</a>
+                        </div>
+                    </article>
+                    <article class="service card-azul-profundo">
+                        <div class="ico">✧</div>
+                        <div class="service-body">
+                            <h3>Consultoria e Inovação</h3>
+                            <p>Planejamento e orientação para identificar oportunidades de evolução tecnológica.</p>
+                            <a href="#contato" class="card-action">SOLICITAR PROJETO ↗</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="center" style="margin-top: 28px;">
+                    <a href="#contato" class="view-all-btn">+ VER TODAS AS SOLUÇÕES +</a>
+                    <p class="note"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- VALORES / O QUE NOS MOVE (COLUNAS CLEAN) -->
+        <section class="section" id="valores">
+            <div class="wrap">
+                <div class="center">
+                    <div class="kicker">NOSSA ESSÊNCIA</div>
+                    <h2>O que nos move.</h2>
+                    <p class="lead">Uma cultura construída sobre colaboração, responsabilidade e vontade de ir além.</p>
+                </div>
+
+                <div class="values">
+                    <div class="value">
+                        <div class="value-head">
+                            <svg class="value-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                <path d="m9 12 2 2 4-4" />
+                            </svg>
+                            <b>Compromisso</b>
+                        </div>
+                        <p class="value-desc">Tecnologia que sustenta, evolui e impulsiona o seu negócio; assumimos o
+                            seu problema como se fosse nosso.</p>
+                        <div class="value-foot">
+                            <span class="value-arrow">↳</span>
+                            <span>Operação contínua com responsabilidade técnica de ponta a ponta.</span>
+                        </div>
+                    </div>
+
+                    <div class="value">
+                        <div class="value-head">
+                            <svg class="value-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                            </svg>
+                            <b>Conhecimento</b>
+                        </div>
+                        <p class="value-desc">Transformamos complexidade técnica em soluções simples, organizadas e
+                            práticas para o seu dia a dia.</p>
+                        <div class="value-foot">
+                            <span class="value-arrow">↳</span>
+                            <span>Decisões fundamentadas em boas práticas de rede e software.</span>
+                        </div>
+                    </div>
+
+                    <div class="value">
+                        <div class="value-head">
+                            <svg class="value-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                                <polyline points="16 7 22 7 22 13" />
+                            </svg>
+                            <b>Crescimento</b>
+                        </div>
+                        <p class="value-desc">Infraestrutura e arquitetura preparadas hoje para acompanhar a expansão da
+                            sua empresa amanhã.</p>
+                        <div class="value-foot">
+                            <span class="value-arrow">↳</span>
+                            <span>Ambientes escaláveis sem precisar refazer tudo do zero.</span>
+                        </div>
+                    </div>
+
+                    <div class="value">
+                        <div class="value-head">
+                            <svg class="value-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                            <b>Colaboração</b>
+                        </div>
+                        <p class="value-desc">Ouvimos, entendemos a realidade da sua equipe e desenvolvemos soluções sob
+                            medida para você.</p>
+                        <div class="value-foot">
+                            <span class="value-arrow">↳</span>
+                            <span>Atendimento próximo e alinhado com o ritmo do seu negócio.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PARCEIROS -->
+        <section class="section" id="parceiros">
+            <div class="wrap">
+                <div class="center">
+                    <div class="kicker">NOSSOS PARCEIROS</div>
+                    <h2>Parceiros que crescem conosco.</h2>
+                    <p class="lead">Empresas de Salvador e região que contam com a gente para manter a tecnologia e o
+                        ambiente funcionando.</p>
+                </div>
+
+                <div class="partners-row">
+                    <div class="partner-item">
+                        <svg height="54" viewBox="0 0 235 54" role="img" aria-label="Centro Educacional Jardim Pampulha">
+                            <defs>
+                                <path id="cejp-top-color" d="M 10,27 A 17,17 0 1,1 44,27" />
+                                <path id="cejp-bottom-color" d="M 9,28 A 18,18 0 0,0 45,28" />
+                            </defs>
+
+                            <circle cx="27" cy="27" r="24" fill="#ffffff" stroke="#146c3b" stroke-width="1.6" />
+                            <circle cx="27" cy="27" r="14.5" fill="none" stroke="#146c3b" stroke-width="1.4" />
+
+                            <text fill="#146c3b" font-family="Plus Jakarta Sans, sans-serif" font-size="3.9"
+                                font-weight="800" letter-spacing="0.45">
+                                <textPath href="#cejp-top-color" startOffset="50%" text-anchor="middle">CENTRO EDUCACIONAL
+                                </textPath>
+                            </text>
+
+                            <text fill="#146c3b" font-family="Plus Jakarta Sans, sans-serif" font-size="3.9"
+                                font-weight="800" letter-spacing="0.45">
+                                <textPath href="#cejp-bottom-color" startOffset="50%" text-anchor="middle">JARDIM PAMPULHA
+                                </textPath>
+                            </text>
+
+                            <g fill="#146c3b" font-family="Plus Jakarta Sans, sans-serif" font-weight="800">
+                                <text x="15.5" y="31" font-size="11.5">C</text>
+                                <text x="23" y="31" font-size="11.5">E</text>
+                                <text x="28.8" y="33.5" font-size="13.5">J</text>
+                                <text x="33.2" y="31" font-size="11.5">P</text>
+                            </g>
+
+                            <text x="60" y="22" fill="#4a5550" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5"
+                                font-weight="500">Centro Educacional</text>
+                            <text x="60" y="39" fill="#146c3b" font-family="Plus Jakarta Sans, sans-serif" font-size="16"
+                                font-weight="800" letter-spacing="-0.3">Jardim Pampulha</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ UNIFICADO COM CONTATO E LOGO SVG -->
+    <footer class="site-footer" id="contato">
+        <div class="footer-cta-area">
+            <div class="wrap footer-cta-content">
+                <p class="footer-cta-lead">
+                    Vamos construir o próximo passo? <span>Conectamos tecnologia e estratégia ao seu negócio.</span>
+                </p>
+                <h2>Construa conosco, venha fazer parte dessa solução.</h2>
+                <div class="footer-cta-actions">
+                    <a class="btn-footer-primary" href="https://wa.me/message/GCJPWC3FMJ2TO1" target="_blank"
+                        rel="noopener noreferrer">Entre em contato →</a>
+                    <a class="btn-footer-secondary" href="mailto:startupc5one@gmail.com">startupc5one@gmail.com</a>
+                </div>
+                <p class="footer-cta-note">Atendimento consultivo • Salvador e Região • Projetos sob medida</p>
+            </div>
+        </div>
+
+        <div class="footer-main">
+            <div class="wrap footer-grid">
+                <div class="footer-brand-col">
+                    <a class="footer-logo" href="#inicio" aria-label="C5ONE início">
+                        <svg viewBox="0 0 100 100" role="img" aria-label="Símbolo de cinco pessoas C5ONE">
+                            <defs>
+                                <linearGradient id="footer-b" x2="1" y2="1">
+                                    <stop stop-color="#00c7ed" />
+                                    <stop offset="1" stop-color="#0759d8" />
+                                </linearGradient>
+                                <linearGradient id="footer-g" x2="1" y2="1">
+                                    <stop stop-color="#a2ed32" />
+                                    <stop offset="1" stop-color="#00a98c" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="46" fill="none" stroke="rgba(255,255,255,0.16)"
+                                stroke-width="1.5" />
+                            <g fill="none" stroke-width="8" stroke-linecap="round">
+                                <path d="M50 17 Q67 23 58 42" stroke="url(#footer-b)" />
+                                <path d="M82 39 Q80 57 61 56" stroke="url(#footer-g)" />
+                                <path d="M69 83 Q51 85 48 65" stroke="url(#footer-b)" />
+                                <path d="M19 65 Q16 48 39 47" stroke="url(#footer-g)" />
+                                <path d="M28 19 Q46 12 48 36" stroke="url(#footer-b)" />
+                            </g>
+                            <g>
+                                <circle cx="50" cy="12" r="7" fill="#0ab6f2" />
+                                <circle cx="87" cy="39" r="7" fill="#6bdc45" />
+                                <circle cx="69" cy="88" r="7" fill="#13b7c4" />
+                                <circle cx="13" cy="66" r="7" fill="#2bcf74" />
+                                <circle cx="25" cy="14" r="7" fill="#087ee0" />
+                            </g>
+                        </svg>
+                        <span class="footer-logo-text"><b>C5</b>ONE<small>TECNOLOGIA &amp; INOVAÇÃO</small></span>
+                    </a>
+                    <p></p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>SOLUÇÕES</h4>
+                    <ul>
+                        <li><a href="#solucoes">Infraestrutura e Redes</a></li>
+                        <li><a href="#solucoes">Cabeamento e Fibra Óptica</a></li>
+                        <li><a href="#solucoes">Segurança e CFTV</a></li>
+                        <li><a href="#solucoes">Suporte e Manutenção</a></li>
+                        <li><a href="#solucoes">Sistemas Digitais</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>EMPRESA</h4>
+                    <ul>
+                        <li><a href="#sobre">Quem somos</a></li>
+                        <li><a href="#valores">Nossa essência</a></li>
+                        <li><a href="#parceiros">Parceiros</a></li>
+                        <li><a href="https://wa.me/message/GCJPWC3FMJ2TO1" target="_blank"
+                                rel="noopener noreferrer">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>CONECTE-SE</h4>
+                    <ul>
+                        <li><a href="https://wa.me/message/GCJPWC3FMJ2TO1" target="_blank"
+                                rel="noopener noreferrer">WhatsApp</a></li>
+                        <li><a href="https://www.instagram.com/startupc5one?utm_source=qr" target="_blank"
+                                rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://www.linkedin.com/company/seu-linkedin" target="_blank"
+                                rel="noopener noreferrer">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="wrap footer-bottom-in">
+                <div class="footer-bottom-left">
+                    <span>© 2026 C5ONE</span>
+                    <a href="mailto:contato@c5one.com.br">startupc5one@gmail.com</a>
+                </div>
+                <div class="footer-bottom-right">
+                    <span>Tecnologia &amp; Inovação · Salvador, BA</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/message/GCJPWC3FMJ2TO1" id="whatsappFlutuante" class="whatsapp-flutuante" target="_blank"
+        rel="noopener noreferrer" aria-label="Falar com a C5ONE no WhatsApp">WhatsApp</a>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
